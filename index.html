@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  
+<header class="flex items-center justify-between bg-[#F7F3ED] font-jost lg:h-20 px-4 md:px-8 lg:px-12 border-b border-gray-300" >
+  <div>
+    <h2 class="font-jost text-xl font-extrabold mr-10">STYLEHUB</h2>
+  </div>
+  
+  <nav class="hidden lg:block">
+    <ul class="flex  items-center gap-5 text-[15px] ">
+      <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#home">Home</a></li>
+        <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#shop">Shop</a></li>
+        <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#collection">Collection</a></li>
+        <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#about">About</a></li>
+        <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#featured">Featured</a></li>
+    </ul>
+  </nav>
+
+  <div class="flex items-center gap-4">
+
+    <div class="relative hidden md:block">
+      <input type="text" placeholder="Search Item"  class="w-60 h-10 pl-4 pr-10 outline-none rounded-2xl border border-gray-500 my-5 hover:border-[#A47755] focus:border-[#A47755] transition-colors duration-300">
+        <i
+        data-lucide="search"
+        class="absolute right-3 top-1/2 -translate-y-1/2 w-5 h-5 ">
+      </i>
+    </div>
+
+     <i data-lucide="shopping-bag" class="w-6 h-6 hover:text-[#A47755] hover:scale-110 transition duration-300"></i>
+
+
+    <button id="menu-btn" class="lg:hidden hover:text-[#A47755] transition-colors duration-300" aria-label="Open menu">
+      <i data-lucide="menu" class="w-6 h-6"></i>
+    </button>
+  </div>
+</header>
+
+<nav id="mobile-menu" class="hidden lg:hidden bg-[#F7F3ED]  font-jost border-b border-gray-300 px-4 md:px-8 py-4">
+    <input type="text" placeholder="Search Item" class="md:hidden w-full h-10 pl-4 mb-3 outline-none rounded-2xl border border-gray-500">
+  <ul class="flex flex-col gap-3 text-[15px]">
+    <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#home">Home</a></li>
+    <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#shop">Shop</a></li>
+    <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#collection">Collection</a></li>
+    <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#about">About</a></li>
+    <li><a class="hover:text-[#A47755] transition-colors duration-300" href="#featured">Featured</a></li>
+  </ul>
+</nav>
+
+<!--hero section-->
+
+<section id="home" class="flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12 bg-[#F7F3ED] font-jost px-4 md:px-8 lg:px-12 py-10 lg:py-16 lg:min-h-[550px]">
+
+  <!--left content-->
+  <div class="max-w-xl text-center tracking-[2px]">
+    <p class="text-lg md:text-2xl my-4">New Collection</p>
+    <h1 class="text-4xl md:text-5xl lg:text-6xl my-4 font-bold">Find your everyday style</h1>
+    <p class="text-base md:text-xl my-4">Discover the latest trends and elevate your wardrobe with our exclusive collection.</p>
+    <button class="bg-amber-950 text-amber-50 px-6 py-3 mt-4 text-base md:text-xl rounded-2xl">Shop Now</button>
+  </div>
+
+  <!--right content-->
+  <div>
+    <img src="https://images.openai.com/static-rsc-4/DZ8ZI9ympx2of0Qr2Yihw4Ecbsp0umhR1ueHyYFT1FcoVIeEAlchJuuF0y0Jqjz-8q9HiYvFjujmI61oQyqLlhSQ13AE3gjTUyJF7EvXeJTb2Ql_tUGpGwRHd8uoFw5V-AGM36_0Fl-ytKajrus8tRAjxKkDLPtzZjo_ZHo5ggVg-sY-Xugo3okTYZGrN9XV?purpose=fullsize"
+         alt="StyleHub fashion model"
+         class="shrink-0 w-52 h-52 md:w-64 md:h-64 lg:w-70 lg:h-70 object-cover rounded-full">
+  </div>
+
+</section>
+
+  <!--Shop by category section-->
+  <section id="shop" class="bg-white px-4 md:px-8 lg:px-12 py-10 lg:py-16">
+  <div class="text-center font-jost">
+    <h2 class="text-2xl md:text-3xl lg:text-4xl font-extrabold tracking-wide">Shop By Category</h2>
+    <p class="text-base md:text-xl tracking-wide mt-2">Explore our collection</p>
+  </div>
+
+  <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mt-8 lg:mt-10">
+    <div>
+      <img src="https://images.openai.com/static-rsc-4/7fs3HeQN_ydrxchUax_TCHONUjklU51XVkbmwQk-5a7V0X7kagPHkwPg1IK7rTKQ6U7S3fFMCV31hQC1vlANufsKVtrLrWTqS2EojQFiZNQeKW15bnAA-nd5G6bO12ElvkRxzgLLpu2wp2HWPEo3dn2aAA6TM5i44gN8qCdvFrki0vjBnPlcSsJ20Tj6GpSb?purpose=fullsize" alt="Category 1" class="w-full h-48 md:h-64 lg:h-80 object-cover rounded-xl hover:opacity-70 transition duration-300 cat-img">
+    </div>
+    <div>
+      <img src="https://images.openai.com/static-rsc-4/EgZ-QM5KxlrgMffaDCGJlUnkggfAjRIS6LPOxA_lwl0qK8Fv_Ti4w9j9ynv3O0R2JTgJk3OCWcZq8rVs4oOTsQvRDXOyCvHUxpaJPQ_iSWybrWQwqVVmrgLGXSfqXfQbOOl9m-6hrBUM9-FYYiX-A15_uRaO4iKwJbgHNx-uKiI?purpose=inline" alt="Category 2" class="w-full h-48 md:h-64 lg:h-80 object-cover rounded-xl hover:opacity-70 transition duration-300 cat-img">
+    </div>
+    <div>
+      <img src="https://images.openai.com/static-rsc-4/pdx8gf-S3Sw_TqIGuPPV_D3aJ9SMaUHLb0mRcUkcFplPjmbrNBosAvU-WgQ5-pGhKkRgBbZT3Zz9moWmO_26tkgr85R4y81SUzV2qCq9hrYfl3Ojja-bS-iXGFxuKcasfGPC0rSYOgYfFissLwYrfXJdxSC4NXrBllIJ1V2SaDlUx_eh9XB4kjnjhOEBfuO1?purpose=fullsize" alt="Category 3" class="w-full h-48 md:h-64 lg:h-80 object-cover rounded-xl hover:opacity-70 transition duration-300 cat-img">
+    </div>
+    <div>
+      <img src="https://images.openai.com/static-rsc-4/7fs3HeQN_ydrxchUax_TCHONUjklU51XVkbmwQk-5a7V0X7kagPHkwPg1IK7rTKQ6U7S3fFMCV31hQC1vlANufsKVtrLrWTqS2EojQFiZNQeKW15bnAA-nd5G6bO12ElvkRxzgLLpu2wp2HWPEo3dn2aAA6TM5i44gN8qCdvFrki0vjBnPlcSsJ20Tj6GpSb?purpose=fullsize" alt="Category 4" class="w-full h-48 md:h-64 lg:h-80 object-cover rounded-xl hover:opacity-70 transition duration-300 cat-img">
+    </div>
+  </div>
+</section>
+<!--Featured section-->
+  <section id="featured" class="bg-[#F7F3ED] px-4 md:px-8 lg:px-12 py-10 lg:py-16">
+
+  <div class="text-center font-jost">
+    <h2 class="text-2xl md:text-3xl lg:text-4xl tracking-wide font-bold">Featured Products</h2>
+    <p class="text-base md:text-xl mt-2 tracking-wide">Our most loved styles</p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mt-8 lg:mt-10">
+
+    <!-- Card 1 -->
+    <div class="bg-white rounded-xl shadow-md overflow-hidden  flex flex-col">
+      <div class="overflow-hidden ">
+        <img src="https://images.~~openai.com/static-rsc-4/yspgggrfiFOOmNmG-Ce10FB8ca_5udhPyXqGO7UQJFxtHG0XQp5MdULaDWz_ZpfPtCjRI6p2H5UWxZZ9EW3jDhO-eKrfVwA9Sfo-cRUJpxVyZThnyqBKI8bV31a-pCqgv1mhK7wpCVDMHUlwZLg407T69M-9XrvPONUh8QdomJqGH1YZhHZ18kv9bPUc4ci0?purpose=fullsize"
+             alt="Casual sweater" class="w-full h-56 md:h-64 lg:h-72 object-cover hover:opacity-70 transition duration-300 product-image">
+      </div>
+      <div class="p-5 flex flex-col gap-2">
+        <h3 class="text-xl lg:text-2xl font-semibold tracking-wide">Casual sweater</h3>
+        <p class="text-base text-gray-500">Comfortable and stylish everyday wear.</p>
+        <div class="flex items-center justify-between mt-3">
+          <p class="text-lg lg:text-xl font-semibold">$800</p>
+          <button class="text-sm md:text-base px-4 py-2 bg-pink-500 font-semibold rounded-2xl">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white rounded-xl shadow-md overflow-hidden  flex flex-col">
+      <div class="overflow-hidden ">
+        <img src="https://images.openai.com/static-rsc-4/QEW8s9OW6t8KZ9u8fxFtHWxx-Q0chPRKdzFnqjlTpQfHh1K69yImb6d0mh4pJomV6fEVJ-qwJ7G-VfZzdVM1lMoe-PlLmW8MrPp4brJBe4DdIp6uUbTUt4u3kXWXE0GcJnmghlFgL9aTO1V1bX85NQWabqpKxuqTQg0s-V4jca5W_C7RkHuRsMwDbzXo4Ln5?purpose=inline"
+             alt="Casual sweater" class="w-full h-56 md:h-64 lg:h-72 object-cover hover:opacity-70 transition duration-300 product-image">
+      </div>
+      <div class="p-5 flex flex-col gap-2">
+        <h3 class="text-xl lg:text-2xl font-semibold tracking-wide">Casual sweater</h3>
+        <p class="text-base text-gray-500">Comfortable and stylish everyday wear.</p>
+        <div class="flex items-center justify-between mt-3">
+          <p class="text-lg lg:text-xl font-semibold">$800</p>
+          <button class="text-sm md:text-base px-4 py-2 bg-pink-500 font-semibold rounded-2xl">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white rounded-xl shadow-md overflow-hidden  flex flex-col">
+      <div class="overflow-hidden ">
+        <img src="https://images.openai.com/static-rsc-4/32EXPAfN5AXXpizQiphfolszuptucxl09LYxP_iU87NRxzG-nDIDYaMEYc-U1Q9AA-OVY8s1iBucd3GiGELXuGzFY4kJe07J1cimp6ayFNaxJ08Cvoz5hl32tNeHH2JfPfGYMKReSwo7KNwpUM8Sf5V1kHF9oCjLl_jXHgoavoG0gjhRIDwRPIMSofPHff5c?purpose=fullsize"
+             alt="Casual sweater" class="w-full h-56 md:h-64 lg:h-72 object-cover hover:opacity-70 transition duration-300 product-image">
+      </div>
+      <div class="p-5 flex flex-col gap-2">
+        <h3 class="text-xl lg:text-2xl font-semibold tracking-wide">Casual sweater</h3>
+        <p class="text-base text-gray-500">Comfortable and stylish everyday wear.</p>
+        <div class="flex items-center justify-between mt-3">
+          <p class="text-lg lg:text-xl font-semibold">$800</p>
+          <button class="text-sm md:text-base px-4 py-2 bg-pink-500 font-semibold rounded-2xl">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-white rounded-xl shadow-md overflow-hidden  flex flex-col">
+      <div class="overflow-hidden ">
+        <img src="https://images.openai.com/static-rsc-4/vIWCfAuT0jPdy9P3bNxODIwKZlSGNNvyzo2nK92DMBX0gE_6pTnntgCC2UtnPYWgbP6anNZD6snuwn1t_prP9OmIvyeJo02rqu4RiD5FixfO_6UM9IHHjLUB0pmFK4a0A5qFm38zON3hNUa-HFos8lpRTqHWLeJI62DZRbk4z4sqArhWMdM_RWt9z-Bq3r2o?purpose=fullsize"
+             alt="Casual sweater" class="w-full h-56 md:h-64 lg:h-72 object-cover hover:opacity-70 transition duration-300 product-image">
+      </div>
+      <div class="p-5 flex flex-col gap-2">
+        <h3 class="text-xl lg:text-2xl font-semibold tracking-wide">Casual sweater</h3>
+        <p class="text-base text-gray-500">Comfortable and stylish everyday wear.</p>
+        <div class="flex items-center justify-between mt-3">
+          <p class="text-lg lg:text-xl font-semibold">$800</p>
+          <button class="text-sm md:text-base px-4 py-2 bg-pink-500 font-semibold rounded-2xl">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="bg-white rounded-xl shadow-md overflow-hidden  flex flex-col">
+      <div class="overflow-hidden ">
+        <img src="https://images.openai.com/static-rsc-4/f6tQOcYyElsCi4vE7PNTevk6MvX7Xk8boadXmyq0IDn-clpKygKszY4fu_azNEOiax2UJ1f4q8i9BrfMkydiY6ozh3gjkuwD_6PlJxiNjGxOLjXCGwg63ZxkawyukgBi2EQf5g8Y9yiyF5zOoh3XNGPEi-nhG3QxckSpjMj-0-lAUBzAUxLRJPNsBQ6YbaJ8?purpose=fullsize"
+             alt="Casual sweater" class="w-full h-56 md:h-64 lg:h-72 object-cover hover:opacity-70 transition duration-300 product-image">
+      </div>
+      <div class="p-5 flex flex-col gap-2">
+        <h3 class="text-xl lg:text-2xl font-semibold tracking-wide">Casual sweater</h3>
+        <p class="text-base text-gray-500">Comfortable and stylish everyday wear.</p>
+        <div class="flex items-center justify-between mt-3">
+          <p class="text-lg lg:text-xl font-semibold">$800</p>
+          <button class="text-sm md:text-base px-4 py-2 bg-pink-500 font-semibold rounded-2xl">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="bg-white rounded-xl shadow-md overflow-hidden  flex flex-col">
+      <div class="overflow-hidden ">
+        <img src="https://images.openai.com/static-rsc-4/VEHrFf2UqhphxJxAhznu4h4AMjsexj1qJVAa8sUgzo-uE6Ufpj0hXIVYRaVNBCMz2Tebz0DTYO1dAWVeGcBB8RdFnZOHrfHfgF6UnOCV028AvhWANuQjO_4dF3_06lmtSElgIELDnfx3wFIIqgZYBdqY9n9Z7g_N6FPOuyls23TiHPJJioFPK91PW3n_4J1O?purpose=fullsize"
+             alt="Casual sweater" class="w-full h-56 md:h-64 lg:h-72 object-cover hover:opacity-70 transition duration-300 product-image">
+      </div>
+      <div class="p-5 flex flex-col gap-2">
+        <h3 class="text-xl lg:text-2xl font-semibold tracking-wide">Casual sweater</h3>
+        <p class="text-base text-gray-500">Comfortable and stylish everyday wear.</p>
+        <div class="flex items-center justify-between mt-3">
+          <p class="text-lg lg:text-xl font-semibold">$800</p>
+          <button class="text-sm md:text-base px-4 py-2 bg-pink-500 font-semibold rounded-2xl">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="bg-white rounded-xl shadow-md overflow-hidden  flex flex-col">
+      <div class="overflow-hidden ">
+        <img src="https://images.openai.com/static-rsc-4/RmPJx1ZGIi6j_Bt31SjZ-tdzMoT9F_KFqbWJxuJ0tA12SizSKNRzAHb3jZ4M62XRK1Z4_AnmUfFtTbuYV72QoVCXgn0cHnqOTycecEXUtxyPqqSrsFPfQ9XCg6A_9gm0DWdeWpw8givTnu6gRXIVHWOXRBWQQMZtAghncmSdsO4?purpose=inline"
+             alt="Casual sweater" class="w-full h-56 md:h-64 lg:h-72 object-cover hover:opacity-70 transition duration-300 product-image">
+      </div>
+      <div class="p-5 flex flex-col gap-2">
+        <h3 class="text-xl lg:text-2xl font-semibold tracking-wide">Casual sweater</h3>
+        <p class="text-base text-gray-500">Comfortable and stylish everyday wear.</p>
+        <div class="flex items-center justify-between mt-3">
+          <p class="text-lg lg:text-xl font-semibold">$800</p>
+          <button class="text-sm md:text-base px-4 py-2 bg-pink-500 font-semibold rounded-2xl">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="bg-white rounded-xl shadow-md overflow-hidden  flex flex-col">
+      <div class="overflow-hidden ">
+        <img src="https://images.openai.com/static-rsc-4/EVgtpxU-ksmrZ2qlON1VZyY2l57zxUOvO0U8hZCORrmKYzv-L55pnSm97zZxpEr_ty5iNZeDrWTlibJCcegYdOS8h6kFm7YbjjTNDAjn_7Ppo8iOYLUaBXjwq9EVDof__oQK236v46kb9nLwHWihRZHDigyvM34vS5xeQr_DPSclpSRXXalMGGz6k0HqyTia?purpose=fullsize"
+             alt="Casual sweater" class="w-full h-56 md:h-64 lg:h-72 object-cover hover:opacity-70 transition duration-300 product-image">
+      </div>
+      <div class="p-5 flex flex-col gap-2">
+        <h3 class="text-xl lg:text-2xl font-semibold tracking-wide">Casual sweater</h3>
+        <p class="text-base text-gray-500">Comfortable and stylish everyday wear.</p>
+        <div class="flex items-center justify-between mt-3">
+          <p class="text-lg lg:text-xl font-semibold">$800</p>
+          <button class="text-sm md:text-base px-4 py-2 bg-pink-500 font-semibold rounded-2xl">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 9 -->
+    <div class="bg-white rounded-xl shadow-md overflow-hidden  flex flex-col">
+      <div class="overflow-hidden ">
+        <img src="https://images.openai.com/static-rsc-4/Lha3Pydu1VZnjUPxJIfW8gTyogExjT-VS3d6mL475GLjAGy0tLUgU5oTikTTQhzuC6HzxhEOoD1n3dLawOlydGCUXeVVa5h2cps3XbcUqANxqKtYq8u5Cd48dPqQF4_7c0EwC2u-TMi7RjacHlnPAobZPC-7qqcEUf3qQyOZlNU?purpose=inline"
+             alt="Casual sweater" class="w-full h-56 md:h-64 lg:h-72 object-cover hover:opacity-70 transition duration-300 product-image">
+      </div>
+      <div class="p-5 flex flex-col gap-2">
+        <h3 class="text-xl lg:text-2xl font-semibold tracking-wide">Casual sweater</h3>
+        <p class="text-base text-gray-500">Comfortable and stylish everyday wear.</p>
+        <div class="flex items-center justify-between mt-3">
+          <p class="text-lg lg:text-xl font-semibold">$800</p>
+          <button class="text-sm md:text-base px-4 py-2 bg-pink-500 font-semibold rounded-2xl">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+ 
+</main>
+
+ <!--Footer-->
+  <footer class="px-4 md:px-8 lg:px-12 py-10 lg:py-16 bg-[#171717] text-[#ffffff]">
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
+
+    <!--column 1-->
+    <div>
+      <h3 class="text-xl lg:text-2xl font-bold">STYLEHUB</h3>
+      <p class="text-[#A3A3A3] text-base py-4">STYLEHUB is a modern and stylish fashion shopping website designed to make online shopping simple and enjoyable. Explore a wide range of fashion collections, including clothing, footwear, and accessories.</p>
+
+      <div class="flex gap-5">
+        <a href="#" aria-label="Instagram" class="text-[#A3A3A3]"><i class="fa-brands fa-instagram text-2xl"></i></a>
+        <a href="#" aria-label="Facebook" class="text-[#A3A3A3]"><i class="fa-brands fa-facebook text-2xl"></i></a>
+        <a href="#" aria-label="X" class="text-[#A3A3A3]"><i class="fa-brands fa-x-twitter text-2xl"></i></a>
+        <a href="#" aria-label="YouTube" class="text-[#A3A3A3]"><i class="fa-brands fa-youtube text-2xl"></i></a>
+      </div>
+    </div>
+
+    <!--column 2-->
+    <div class="flex flex-col text-base gap-3">
+      <h3 class="text-lg lg:text-xl font-bold">Quick Links</h3>
+      <a class="text-[#A3A3A3]" href="#home">Home</a>
+      <a class="text-[#A3A3A3]" href="#about">About</a>
+      <a class="text-[#A3A3A3]" href="#featured">Featured</a>
+      <a class="text-[#A3A3A3]" href="#contact">Contact</a>
+    </div>
+
+    <!--column 3-->
+    <div class="flex flex-col text-base gap-3">
+      <h3 class="text-lg lg:text-xl font-bold">Customer support</h3>
+      <a class="text-[#A3A3A3]" href="#contact">Contact</a>
+      <a class="text-[#A3A3A3]" href="#FAQ">FAQ</a>
+      <a class="text-[#A3A3A3]" href="#policy">Shipping policy</a>
+      <a class="text-[#A3A3A3]" href="#return">Return</a>
+    </div>
+
+    <!--column 4-->
+    <div>
+      <h3 class="text-lg lg:text-xl font-bold">Newsletter</h3>
+      <p class="text-[#A3A3A3] text-base py-4">Get updates about the collection and special offers.</p>
+
+      <input type="email" placeholder="Enter your email address" class="w-full px-4 py-3 text-base bg-amber-50 text-[#130e0e] rounded-full outline-none">
+      <button class="w-full mt-3 py-3 bg-[#A47755] text-white font-bold rounded-full">Subscribe</button>
+    </div>
+
+  </div>
+
+  <hr class="border-[#A3A3A3] mt-8 lg:mt-10">
+
+  <div class="text-center">
+    <p class="text-[#A3A3A3] text-sm tracking-wide md:tracking-widest pt-6">© 2026 STYLEHUB. All Rights Reserved.</p>
+  </div>
+</footer>
+<script>
+
+  lucide.createIcons();
+   document.getElementById("menu-btn").addEventListener("click", () => {
+    document.getElementById("mobile-menu").classList.toggle("hidden");
+  });
+</script>
+</body>
+</html>

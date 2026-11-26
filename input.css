@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@theme {
+  --font-jost:"jost", sans-serif; 
+  
+}
+
+.cat-img{
+  @apply w-full h-50 object-cover rounded-xl transition-transform duration-500 ease-in-out hover:scale-110  ;
+}
+.product-card{
+  @apply bg-white rounded-xl shadow-md overflow-hidden flex flex-col ;
+}
+.product-image{
+  @apply w-full h-72 object-cover transition-transform duration-500 ease-in-out hover:scale-110;
+}
